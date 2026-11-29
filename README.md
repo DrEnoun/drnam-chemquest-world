@@ -128,3 +128,15 @@ The button at the top of the map switches between two ways to play (saved on the
 
 - **Tap a world on the map** and a big card pops up with **Play now** (it continues from the next level), **Choose a level**, and the world's progress. **Double-tap** (or double-click) a world to jump straight in.
 - While a game is being played the page is locked: no scrolling, bounce or pinch zoom (`js/playlock.js`). Thermo Track fills the screen while you run, and the track gets taller on an upright phone.
+
+---
+
+## Licence
+
+© 2026 Ts. Dr. Nur 'Ainun Mokhtar (Dr. NAM), Universiti Teknologi MARA.
+
+Shared under the [Creative Commons Attribution 4.0 licence (CC BY 4.0)](LICENSE). You are welcome to use, share and adapt it, including in your own classes. Please credit **DR NAM's CHEMQUEST by Chemistry with Dr. NAM**.
+
+The Dr. NAM name, logo and mascot are not part of this licence.
+
+Fonts (in `brand/fonts/`) and libraries (in `vendor/`) are made by other people and keep their own licences.
